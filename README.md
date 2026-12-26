@@ -1,4 +1,4 @@
-# Hey, I’m Nathan 👋
+# Hey, I’m Nate 👋
 
 I’m a systems-minded engineer and founder working at the intersection of **adaptive interfaces, AI, and human-centred design**.
 
