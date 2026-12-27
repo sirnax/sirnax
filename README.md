@@ -2,24 +2,23 @@
 
 I’m a systems-minded engineer and founder working at the intersection of **adaptive interfaces, AI, and human-centred design**.
 
-## [Bakerling](https://github.com/bakerling/bakerling)
+## [Bakerling](https://bakerling.com)
 
-I built **Bakerling**, an open-source dictation app for Mac. Hold <kbd>fn</kbd> and speak. Your words appear wherever your cursor is.
+I built **Bakerling**, a dictation app for Mac. Hold <kbd>fn</kbd> and speak. Your words appear wherever your cursor is.
 
 <p align="center">
-  <a href="https://github.com/bakerling/bakerling">
+  <a href="https://bakerling.com">
     <picture>
-      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bakerling/bakerling/main/docs/readme/walkthrough-dark-still.webp">
-      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/bakerling/bakerling/main/docs/readme/walkthrough-light-still.webp">
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bakerling/bakerling/main/docs/readme/walkthrough-dark.webp">
-      <img src="https://raw.githubusercontent.com/bakerling/bakerling/main/docs/readme/walkthrough-light.webp" width="100%" alt="Hold the fn key and talk. A penguin in a chef's hat pops up from behind the key while it records, then the words appear in a chat, an AI assistant, a code editor and an email.">
+      <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bakerling/.github/main/profile/images/walkthrough-dark-still.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/bakerling/.github/main/profile/images/walkthrough-light-still.webp">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bakerling/.github/main/profile/images/walkthrough-dark.webp">
+      <img src="https://raw.githubusercontent.com/bakerling/.github/main/profile/images/walkthrough-light.webp" width="100%" alt="Hold the fn key and talk. A penguin in a chef's hat pops up from behind the key while it records, then the words appear in a chat, an AI assistant, a code editor and an email.">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bakerling/bakerling"><strong>Explore the code</strong></a> ·
-  <a href="https://bakerling.com">Visit Bakerling</a> ·
+  <a href="https://bakerling.com"><strong>Visit Bakerling</strong></a> ·
   <a href="https://api.bakerling.com/download/latest.dmg">Download for Mac</a>
 </p>
 
